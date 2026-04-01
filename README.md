@@ -22,3 +22,4 @@ Un lecteur MP3 simple et léger développé en Python avec une interface graphiq
 ```bash
 git clone https://github.com/Richerrail/minip3.git
 cd minip3
+python minip3.py
